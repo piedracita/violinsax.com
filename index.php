@@ -250,7 +250,7 @@ $lang = 'es';
 
                 <div class="form-actions">
                     <button type="submit" class="btn-primary">Enviar Solicitud</button>
-                    <p class="alt-contact">O escríbenos directamente a <a href="<?php echo $mailto_url; ?>">info@violinsaxfusion.com</a></p>
+                    <p class="alt-contact">O escríbenos directamente a <a href="<?php echo $mailto_url; ?>">info@violinsax.com</a></p>
                 </div>
             </form>
         </div>

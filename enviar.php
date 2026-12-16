@@ -1,5 +1,5 @@
 <?php
-$to_email  = "info@violinsaxfusion.com";
+$to_email  = "info@violinsax.com";
 $site_name = "Violin & Sax Fusion";
 
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
@@ -119,7 +119,7 @@ if (empty($errors)) {
     $body .= "--------------------------------------------------\n";
     $body .= "Mensaje:\n" . ($mensaje !== '' ? $mensaje : "(Sin mensaje adicional)") . "\n";
 
-    $from_domain = "noreply@violinsaxfusion.com";
+    $from_domain = "noreply@violinsax.com";
     $headers  = "From: {$site_name} <{$from_domain}>\r\n";
     $headers .= "Reply-To: {$nombre} <{$email_raw}>\r\n";
     $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";

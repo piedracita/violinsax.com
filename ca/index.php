@@ -191,7 +191,7 @@
                     </div>
                     <div class="form-group">
                         <label for="email">Correu electrònic *</label>
-                        <input type="email" id="email" name="email" required placeholder="tu@correu.cat">
+                        <input type="email" id="email" name="email" required placeholder="tu@email.cat">
                     </div>
                 </div>
 
@@ -225,7 +225,7 @@
 
                 <div class="form-actions">
                     <button type="submit" class="btn-primary">Enviar Sol·licitud</button>
-                    <p class="alt-contact">O escriu-nos directament a <a href="<?php echo $mailto_url; ?>">info@violinsaxfusion.com</a></p>
+                    <p class="alt-contact">O escriu-nos directament a <a href="<?php echo $mailto_url; ?>">info@violinsax.com</a></p>
                 </div>
             </form>
         </div>

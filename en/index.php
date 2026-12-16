@@ -225,7 +225,7 @@
 
                 <div class="form-actions">
                     <button type="submit" class="btn-primary">Send Inquiry</button>
-                    <p class="alt-contact">Or write directly to <a href="<?php echo $mailto_url; ?>">info@violinsaxfusion.com</a></p>
+                    <p class="alt-contact">Or write directly to <a href="<?php echo $mailto_url; ?>">info@violinsax.com</a></p>
                 </div>
             </form>
         </div>

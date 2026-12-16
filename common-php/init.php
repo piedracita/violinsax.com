@@ -6,7 +6,7 @@ if (!isset($lang)) {
 
 // Dades de contacte (edita-les aquí)
 $phone_whatsapp = '34625171701'; // Sense el '+' ni espais
-$email_contact  = 'info@violinsaxfusion.com';
+$email_contact  = 'info@violinsax.com';
 
 switch ($lang) {
     case 'en':
