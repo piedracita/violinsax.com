@@ -1,0 +1,620 @@
+/* ==========================================
+   Variables i Reset
+   ========================================== */
+:root {
+    --bg-dark: #0b0b0e;
+    --bg-dark-alt: #141419;
+    --gold: #d4af37;
+    --gold-hover: #e6c65a;
+    --text-main: #f3f3f3;
+    --text-muted: #a6a6b0;
+    --border-color: rgba(255, 255, 255, 0.08);
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+}
+
+h2 span, h1 span {
+    color: var(--gold);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* ==========================================
+   Header i Menú de Navegació
+   ========================================== */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background: rgba(11, 11, 14, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 76px;
+}
+
+.brand-logo {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.brand-logo span {
+    color: var(--gold);
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-list > li {
+    position: relative;
+}
+
+.nav-list a {
+    font-size: 0.9rem;
+    color: var(--text-main);
+}
+
+.nav-list a:hover {
+    color: var(--gold);
+}
+
+.has-dropdown i {
+    font-size: 0.7rem;
+    margin-left: 4px;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    background: var(--bg-dark-alt);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 10px 0;
+    list-style: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.25s ease;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.has-dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 9px 18px;
+    font-size: 0.85rem;
+}
+
+.dropdown-menu li a:hover {
+    background: rgba(212, 175, 55, 0.1);
+}
+
+.lang-switch {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.lang-switch a.active {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.btn-nav {
+    border: 1px solid var(--gold);
+    padding: 8px 18px;
+    border-radius: 4px;
+    color: var(--gold) !important;
+}
+
+.btn-nav:hover {
+    background: var(--gold);
+    color: var(--bg-dark) !important;
+}
+
+.mobile-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text-main);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* ==========================================
+   Hero Section
+   ========================================== */
+.hero {
+    position: relative;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(11, 11, 14, 0.92), rgba(11, 11, 14, 0.65));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+}
+
+.pre-title {
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    font-size: 0.78rem;
+    color: var(--gold);
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: clamp(2.6rem, 6vw, 4.5rem);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    color: #d4d4dc;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--bg-dark);
+    padding: 13px 28px;
+    border-radius: 4px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: var(--gold-hover);
+}
+
+.btn-outline {
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 13px 28px;
+    border-radius: 4px;
+}
+
+.btn-outline:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+/* ==========================================
+   Seccions i Graelles
+   ========================================== */
+.section {
+    padding: 80px 0;
+}
+
+.bg-dark-alt {
+    background-color: var(--bg-dark-alt);
+}
+
+.section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.section-header h2 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    margin-bottom: 12px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 28px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 32px;
+}
+
+/* Targetes */
+.card, .service-box {
+    background: var(--bg-dark);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 30px 24px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover, .service-box:hover {
+    transform: translateY(-4px);
+    border-color: rgba(212, 175, 55, 0.5);
+}
+
+.card-icon, .service-box i {
+    font-size: 1.8rem;
+    color: var(--gold);
+    margin-bottom: 16px;
+}
+
+.card h3, .service-box h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.card p, .service-box p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+}
+
+.card-link {
+    color: var(--gold);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* ==========================================
+   Vídeos Responsius (16:9 Natiu YouTube)
+   ========================================== */
+.video-wrapper-responsive {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.video-wrapper-responsive iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-caption {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+/* ==========================================
+   Galeria de Fotos
+   ========================================== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    aspect-ratio: 4 / 3;
+    display: block;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+/* ==========================================
+   About
+   ========================================== */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 48px;
+    align-items: center;
+}
+
+.about-text p {
+    color: var(--text-muted);
+    margin-bottom: 18px;
+}
+
+.rounded-img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+}
+
+/* ==========================================
+   Formulari de Contacte
+   ========================================== */
+.contact-wrapper {
+    max-width: 760px;
+}
+
+.contact-form {
+    background: var(--bg-dark-alt);
+    padding: 36px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+    color: #d4d4dc;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    background: var(--bg-dark);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    color: var(--text-main);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.form-actions {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.alt-contact {
+    margin-top: 14px;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+.alt-contact a {
+    color: var(--gold);
+}
+
+/* ==========================================
+   Footer
+   ========================================== */
+.site-footer {
+    background: #070709;
+    border-top: 1px solid var(--border-color);
+    padding: 60px 0 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 36px;
+    padding-bottom: 40px;
+}
+
+.footer-logo {
+    margin-bottom: 14px;
+    font-size: 1.25rem;
+}
+
+.footer-logo span {
+    color: var(--gold);
+}
+
+.footer-col p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+.footer-col h4 {
+    color: var(--gold);
+    margin-bottom: 16px;
+    font-size: 1.05rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 9px;
+}
+
+.footer-col ul li a {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+.footer-col ul li a:hover {
+    color: var(--text-main);
+}
+
+.social-links {
+    display: flex;
+    gap: 14px;
+}
+
+.social-links a {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+}
+
+.social-links a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border-color);
+    padding: 20px 0;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+/* ==========================================
+   Botó Flotant de WhatsApp
+   ========================================== */
+.whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 58px;
+    height: 58px;
+    background-color: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    z-index: 1000;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.08);
+    background-color: #20bd5a;
+}
+
+/* ==========================================
+   Responsive Mòbil
+   ========================================== */
+@media (max-width: 900px) {
+    .mobile-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: var(--bg-dark-alt);
+        border-bottom: 1px solid var(--border-color);
+        display: none;
+        padding: 20px;
+    }
+
+    .main-nav.open {
+        display: block;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border: none;
+        padding-left: 16px;
+        display: block;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}

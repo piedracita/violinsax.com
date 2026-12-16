@@ -1,0 +1,65 @@
+<footer class="site-footer" id="zonas">
+    <div class="container footer-grid">
+        <div class="footer-col">
+            <h3 class="footer-logo">VIOLIN &amp; SAX <span>FUSION</span></h3>
+            <p>Duo professional de violí i saxòfon amb la Diana i l'Arnald (SAXONARA). Música en directe d'alta elegància per a bodes, hotels, terrasses i esdeveniments corporatius.</p>
+            <div class="social-links">
+                <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="<?php echo $wa_url; ?>" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Formacions</h4>
+            <ul>
+                <li><a href="/ca/index.php#duo">Duo Violí &amp; Saxo</a></li>
+                <li><a href="/ca/violinista-bodes.php">Contractar Violinista (Diana)</a></li>
+                <li><a href="/ca/saxofonista-esdeveniments.php">Contractar Saxofonista (Arnald)</a></li>
+                <li><a href="/ca/dj-saxo-violi.php">DJ &amp; Saxo en directe</a></li>
+                <li><a href="/ca/dj-saxo-violi.php">DJ &amp; Violí elèctric</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Serveis</h4>
+            <ul>
+                <li><a href="/ca/index.php#servicios">Música per a Bodes</a></li>
+                <li><a href="/ca/index.php#servicios">Terrasses &amp; Rooftops</a></li>
+                <li><a href="/ca/index.php#servicios">Esdeveniments Corporatius</a></li>
+                <li><a href="/ca/index.php#servicios">Festes Privades &amp; Viles</a></li>
+                <li><a href="/ca/saxofonista-esdeveniments.php#jazz">Esdeveniments Jazz (Saxo)</a></li>
+                <li><a href="/ca/violinista-bodes.php#romantico">Cerimònies Romàntiques (Violí)</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Àrees d'Actuació</h4>
+            <ul>
+                <li><a href="/ca/barcelona.php">Violinista i Saxofonista a Barcelona</a></li>
+                <li><a href="/ca/sitges.php">Música per a Bodes a Sitges</a></li>
+                <li><a href="/ca/girona.php">Girona &amp; Costa Brava</a></li>
+                <li><a href="/ca/tarragona.php">Esdeveniments a Tarragona</a></li>
+                <li><a href="/ca/madrid.php">Duo Violí i Saxo a Madrid</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <p>&copy; <?php echo date('Y'); ?> Violin &amp; Sax Fusion — Diana &amp; Arnald SAXONARA. Tots els drets reservats.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const toggle = document.getElementById('mobileToggle');
+    const nav = document.getElementById('mainNav');
+    if (toggle && nav) {
+        toggle.addEventListener('click', function() {
+            nav.classList.toggle('open');
+        });
+    }
+});
+</script>

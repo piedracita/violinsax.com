@@ -1,0 +1,10 @@
+# Fitxers del sistema i editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Fitxers temporals o de configuració sensible
+*.log
+.env
+config-local.php

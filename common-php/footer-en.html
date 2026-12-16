@@ -1,0 +1,65 @@
+<footer class="site-footer" id="zonas">
+    <div class="container footer-grid">
+        <div class="footer-col">
+            <h3 class="footer-logo">VIOLIN &amp; SAX <span>FUSION</span></h3>
+            <p>Professional violin and saxophone duo featuring Diana and Arnald (SAXONARA). Upscale live music for weddings, hotels, terraces, and corporate events.</p>
+            <div class="social-links">
+                <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="<?php echo $wa_url; ?>" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Lineups</h4>
+            <ul>
+                <li><a href="/en/index.php#duo">Violin &amp; Sax Duo</a></li>
+                <li><a href=" /en/wedding-violin.php">Hire Violinist (Diana)</a></li>
+                <li><a href=" /en/saxophonist-events.php">Hire Saxophonist (Arnald)</a></li>
+                <li><a href=" /en/dj-sax-violin.php">Live DJ &amp; Sax</a></li>
+                <li><a href=" /en/dj-sax-violin.php">Live DJ &amp; Electric Violin</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+                <li><a href="/en/index.php#servicios">Wedding Music</a></li>
+                <li><a href="/en/index.php#servicios">Terraces &amp; Rooftops</a></li>
+                <li><a href="/en/index.php#servicios">Corporate Events</a></li>
+                <li><a href="/en/index.php#servicios">Private Parties &amp; Villas</a></li>
+                <li><a href=" /en/saxophonist-events.php#jazz">Jazz Events (Sax)</a></li>
+                <li><a href=" /en/wedding-violin.php#romantico">Romantic Ceremonies (Violin)</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Locations</h4>
+            <ul>
+                <li><a href="/en/barcelona.php">Violinist &amp; Saxophonist in Barcelona</a></li>
+                <li><a href="/en/sitges.php">Wedding Music in Sitges</a></li>
+                <li><a href="/en/girona.php">Girona &amp; Costa Brava</a></li>
+                <li><a href="/en/tarragona.php">Events in Tarragona</a></li>
+                <li><a href="/en/madrid.php">Violin &amp; Sax Duo in Madrid</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <p>&copy; <?php echo date('Y'); ?> Violin &amp; Sax Fusion — Diana &amp; Arnald SAXONARA. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const toggle = document.getElementById('mobileToggle');
+    const nav = document.getElementById('mainNav');
+    if (toggle && nav) {
+        toggle.addEventListener('click', function() {
+            nav.classList.toggle('open');
+        });
+    }
+});
+</script>
