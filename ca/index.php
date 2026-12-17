@@ -109,31 +109,9 @@
         </div>
     </section>
 
-    <section id="videos" class="section bg-dark-alt">
-        <div class="container">
-            <div class="section-header">
-                <span class="pre-title">En Directe</span>
-                <h2>Els Nostres <span>Vídeos</span></h2>
-                <p>Escolta com sonem en bodes i esdeveniments reals. Prem play per reproduir-los aquí mateix.</p>
-            </div>
-
-            <div class="grid-2">
-                <div>
-                    <div class="video-wrapper-responsive">
-                        <iframe src="https://www.youtube.com/embed/P-3xPBERJeg" title="Violin & Sax Fusion en directe" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-                    </div>
-                    <p class="video-caption">Duo Violí &amp; Saxo — Còctel i Sunset a Barcelona</p>
-                </div>
-
-                <div>
-                    <div class="video-wrapper-responsive">
-                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Saxo i Violí en Bodes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-                    </div>
-                    <p class="video-caption">Festa amb DJ, Saxo &amp; Violí Elèctric</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!-- VIDEOS MAIN -->
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/videos/main-ca.html"; ?>
+    <!-- /VIDEOS MAIN -->
 
     <section id="fotos" class="section">
         <div class="container">

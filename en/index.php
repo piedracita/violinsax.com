@@ -109,31 +109,9 @@
         </div>
     </section>
 
-    <section id="videos" class="section bg-dark-alt">
-        <div class="container">
-            <div class="section-header">
-                <span class="pre-title">Live Performances</span>
-                <h2>Watch Our <span>Videos</span></h2>
-                <p>Hear how we sound at real weddings and events. Hit play to watch right here on the page.</p>
-            </div>
-
-            <div class="grid-2">
-                <div>
-                    <div class="video-wrapper-responsive">
-                        <iframe src="https://www.youtube.com/embed/P-3xPBERJeg" title="Violin & Sax Fusion live" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-                    </div>
-                    <p class="video-caption">Violin &amp; Sax Duo — Cocktail &amp; Sunset in Barcelona</p>
-                </div>
-
-                <div>
-                    <div class="video-wrapper-responsive">
-                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Sax and Violin at Weddings" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-                    </div>
-                    <p class="video-caption">Party Set with DJ, Sax &amp; Electric Violin</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!-- VIDEOS MAIN -->
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/videos/main-en.html"; ?>
+    <!-- /VIDEOS MAIN -->
 
     <section id="fotos" class="section">
         <div class="container">

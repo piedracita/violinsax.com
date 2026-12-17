@@ -117,46 +117,10 @@ $lang = 'es';
         </div>
     </section>
 
-    <!-- VÍDEOS DE YOUTUBE (Embeds natius 16:9) -->
-    <section id="videos" class="section bg-dark-alt">
-        <div class="container">
-            <div class="section-header">
-                <span class="pre-title">En Directo</span>
-                <h2>Nuestros <span>Vídeos</span></h2>
-                <p>Escucha cómo sonamos en bodas y eventos reales. Pulsa play para reproducir aquí mismo.</p>
-            </div>
+    <!-- VIDEOS MAIN -->
+    <?php include "common-php/videos/main-es.html"; ?>
+    <!-- /VIDEOS MAIN -->
 
-            <div class="grid-2">
-                <div>
-                    <div class="video-wrapper-responsive">
-                        <!-- Canvia l'ID del vídeo de YouTube -->
-                        <iframe 
-                            src="https://www.youtube.com/embed/P-3xPBERJeg" 
-                            title="Violin & Sax Fusion en directo" 
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                            allowfullscreen 
-                            loading="lazy">
-                        </iframe>
-                    </div>
-                    <p class="video-caption">Dúo Violín &amp; Saxo — Cóctel y Sunset en Barcelona</p>
-                </div>
-
-                <div>
-                    <div class="video-wrapper-responsive">
-                        <!-- Canvia l'ID del vídeo de YouTube -->
-                        <iframe 
-                            src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
-                            title="Saxo y Violín en Bodas" 
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                            allowfullscreen 
-                            loading="lazy">
-                        </iframe>
-                    </div>
-                    <p class="video-caption">Fiesta con DJ, Saxo &amp; Violín Eléctrico</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- GALERIA DE FOTOS -->
     <section id="fotos" class="section">
