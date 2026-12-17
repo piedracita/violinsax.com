@@ -113,44 +113,13 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/videos/main-ca.html"; ?>
     <!-- /VIDEOS MAIN -->
 
-    <section id="fotos" class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="pre-title">Galeria</span>
-                <h2>Moments <span>Inoblidables</span></h2>
-            </div>
+    <!-- GALLERIES MAIN -->
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/galleries/main-ca.html"; ?>
+    <!-- /GALLERIES MAIN -->
 
-            <div class="gallery-grid">
-                <a href="/assets/img/foto1.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Saxofonista en esdeveniment" loading="lazy">
-                </a>
-                <a href="/assets/img/foto2.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=800&q=80" alt="Violinista tocant en boda" loading="lazy">
-                </a>
-                <a href="/assets/img/foto3.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="Festa privada amb música en directe" loading="lazy">
-                </a>
-                <a href="/assets/img/foto4.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Boda elegant en terrassa" loading="lazy">
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section id="about" class="section bg-dark-alt">
-        <div class="container about-grid">
-            <div class="about-text">
-                <span class="pre-title">Qui som</span>
-                <h2>Diana &amp; <span>Arnald SAXONARA</span></h2>
-                <p>Som dos músics professionals units per la passió pel directe i la cura per cada detall. Després de centenars d'actuacions en hotels, masies i terrasses de primer nivell, hem creat <strong>Violin &amp; Sax Fusion</strong> per oferir un format versàtil, sofisticat i ple d'energia.</p>
-                <p>Disposem d'equip de so professional compacte, autònom i sense fils per moure'ns amb comoditat entre cerimònies a l'aire lliure i espais de festa sense cables a la vista.</p>
-                <a href="<?php echo $wa_url; ?>" target="_blank" rel="noopener" class="btn-primary">Parlar per WhatsApp</a>
-            </div>
-            <div class="about-media">
-                <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=800&q=80" alt="Violin & Sax Fusion Diana i Arnald" class="rounded-img" loading="lazy">
-            </div>
-        </div>
-    </section>
+    <!-- ABOUT -->
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/about/ca.html"; ?>
+    <!-- /ABOUT -->
 
     <section id="contacto" class="section">
         <div class="container contact-wrapper">

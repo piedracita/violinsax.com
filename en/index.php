@@ -113,44 +113,15 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/videos/main-en.html"; ?>
     <!-- /VIDEOS MAIN -->
 
-    <section id="fotos" class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="pre-title">Gallery</span>
-                <h2>Unforgettable <span>Moments</span></h2>
-            </div>
+    <!-- GALLERIES MAIN -->
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/galleries/main-en.html"; ?>
+    <!-- /GALLERIES MAIN -->
 
-            <div class="gallery-grid">
-                <a href="/assets/img/foto1.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Saxophonist performing at upscale event" loading="lazy">
-                </a>
-                <a href="/assets/img/foto2.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=800&q=80" alt="Violinist playing at wedding" loading="lazy">
-                </a>
-                <a href="/assets/img/foto3.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="Private party with live music" loading="lazy">
-                </a>
-                <a href="/assets/img/foto4.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Elegant terrace wedding" loading="lazy">
-                </a>
-            </div>
-        </div>
-    </section>
+    <!-- ABOUT -->
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/about/en.html"; ?>
+    <!-- /ABOUT -->
 
-    <section id="about" class="section bg-dark-alt">
-        <div class="container about-grid">
-            <div class="about-text">
-                <span class="pre-title">About Us</span>
-                <h2>Diana &amp; <span>Arnald SAXONARA</span></h2>
-                <p>We are two professional musicians united by a passion for live performance and attention to detail. After hundreds of shows at top hotels, estates, and terraces across Spain, we created <strong>Violin &amp; Sax Fusion</strong> to deliver a versatile, refined, and high-energy format.</p>
-                <p>We bring compact, wireless, self-powered professional sound equipment so we can move effortlessly between outdoor ceremonies and main reception spaces without visible cables.</p>
-                <a href="<?php echo $wa_url; ?>" target="_blank" rel="noopener" class="btn-primary">Chat on WhatsApp</a>
-            </div>
-            <div class="about-media">
-                <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=800&q=80" alt="Violin & Sax Fusion Diana and Arnald" class="rounded-img" loading="lazy">
-            </div>
-        </div>
-    </section>
+
 
     <section id="contacto" class="section">
         <div class="container contact-wrapper">

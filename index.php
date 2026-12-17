@@ -122,46 +122,13 @@ $lang = 'es';
     <!-- /VIDEOS MAIN -->
 
 
-    <!-- GALERIA DE FOTOS -->
-    <section id="fotos" class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="pre-title">Galería</span>
-                <h2>Momentos <span>Inolvidables</span></h2>
-            </div>
+    <!-- GALERIA MAIN -->
+    <?php include "common-php/galleries/main-es.html"; ?>
+    <!-- /GALERIA MAIN -->
 
-            <div class="gallery-grid">
-                <a href="/assets/img/foto1.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Saxofonista en evento de lujo" loading="lazy">
-                </a>
-                <a href="/assets/img/foto2.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=800&q=80" alt="Violinista tocando en boda" loading="lazy">
-                </a>
-                <a href="/assets/img/foto3.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="Fiesta privada con música en directo" loading="lazy">
-                </a>
-                <a href="/assets/img/foto4.jpg" target="_blank" class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Boda elegante en terraza" loading="lazy">
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- SOBRE NOSOTROS -->
-    <section id="about" class="section bg-dark-alt">
-        <div class="container about-grid">
-            <div class="about-text">
-                <span class="pre-title">Quiénes somos</span>
-                <h2>Diana &amp; <span>Arnald SAXONARA</span></h2>
-                <p>Somos dos músicos profesionales unidos por la pasión por el directo y el cuidado por cada detalle. Tras cientos de actuaciones en los hoteles, masías y terrazas más exclusivas de Cataluña y España, creamos <strong>Violin &amp; Sax Fusion</strong> para ofrecer un formato versátil, sofisticado y lleno de energía.</p>
-                <p>Contamos con equipo de sonido profesional compacto, autónomo e inalámbrico, lo que nos permite actuar tanto en ceremonias al aire libre como en grandes salas sin cables visibles.</p>
-                <a href="<?php echo $wa_url; ?>" target="_blank" rel="noopener" class="btn-primary">Hablar por WhatsApp</a>
-            </div>
-            <div class="about-media">
-                <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=800&q=80" alt="Violin & Sax Fusion Diana y Arnald" class="rounded-img" loading="lazy">
-            </div>
-        </div>
-    </section>
+    <!-- ABOUT -->
+    <?php include "common-php/about/es.html"; ?>
+    <!-- /ABOUT -->
 
     <!-- FORMULARIO DE CONTACTO -->
     <section id="contacto" class="section">
