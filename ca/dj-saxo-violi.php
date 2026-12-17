@@ -5,7 +5,7 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>DJ + Saxo i DJ + Violí en Directe per a Festes i Bodes | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Xou de DJ amb saxòfon o DJ amb violí en directe per a bodes, festes privades, beach clubs i esdeveniments corporatius a Barcelona, Sitges, Girona, Tarragona i Madrid.">
-    <link rel="canonical" href="https://www.tudominio.com/ca/dj-saxo-violi.php">
+    <link rel="canonical" href="https://www.violinsax.com/ca/dj-saxo-violi.php">
 </head>
 <body>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-ca.html"; ?>

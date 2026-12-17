@@ -5,7 +5,7 @@
     <?php include "common-php/head.html"; ?>
     <title>Violinista y Saxofonista para Eventos en Tarragona | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Dúo de violín y saxofón, violinista, saxofonista y DJ con saxo o violín para bodas, terrazas y eventos corporativos en Tarragona y Costa Dorada.">
-    <link rel="canonical" href="https://www.tudominio.com/tarragona.php">
+    <link rel="canonical" href="https://www.violinsax.com/tarragona.php">
 </head>
 <body>
     <?php include "common-php/navbar-es.html"; ?>

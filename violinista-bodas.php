@@ -5,7 +5,7 @@
     <?php include "common-php/head.html"; ?>
     <title>Contratar Violinista para Bodas y Eventos Románticos | Diana</title>
     <meta name="description" content="Violinista profesional (Diana) para ceremonias de boda, momentos románticos, cenas íntimas y eventos en Barcelona, Sitges, Girona, Tarragona y Madrid.">
-    <link rel="canonical" href="https://www.tudominio.com/violinista-bodas.php">
+    <link rel="canonical" href="https://www.violinsax.com/violinista-bodas.php">
 </head>
 <body>
     <?php include "common-php/navbar-es.html"; ?>

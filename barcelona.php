@@ -5,7 +5,7 @@
     <?php include "common-php/head.html"; ?>
     <title>Violinista y Saxofonista para Bodas en Barcelona | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Dúo de violín y saxofón para bodas, hoteles de lujo y eventos corporativos en Barcelona. Diana y Arnald SAXONARA en directo.">
-    <link rel="canonical" href="https://www.tudominio.com/barcelona.php">
+    <link rel="canonical" href="https://www.violinsax.com/barcelona.php">
 </head>
 <body>
     <?php include "common-php/navbar-es.html"; ?>

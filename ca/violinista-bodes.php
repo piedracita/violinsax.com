@@ -5,7 +5,7 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>Contractar Violinista per a Bodes i Moments Romàntics | Diana</title>
     <meta name="description" content="Violinista professional (Diana) per a cerimònies de boda, moments romàntics, sopars íntims i esdeveniments a Barcelona, Sitges, Girona, Tarragona i Madrid.">
-    <link rel="canonical" href="https://www.tudominio.com/ca/violinista-bodes.php">
+    <link rel="canonical" href="https://www.violinsax.com/ca/violinista-bodes.php">
 </head>
 <body>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-ca.html"; ?>

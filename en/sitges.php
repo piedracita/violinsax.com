@@ -5,7 +5,7 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>Live Music for Weddings &amp; Events in Sitges | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Violin and saxophone duo, soloists, and DJ with sax or violin for weddings, villas, terraces, and beach clubs in Sitges. Diana and Arnald SAXONARA live.">
-    <link rel="canonical" href="https://www.tudominio.com/en/sitges.php">
+    <link rel="canonical" href="https://www.violinsax.com/en/sitges.php">
 </head>
 <body>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-en.html"; ?>

@@ -5,10 +5,10 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>Violin &amp; Sax Fusion | Violin &amp; Saxophone Duo for Weddings &amp; Events</title>
     <meta name="description" content="Book Violin &amp; Sax Fusion (Diana and Arnald SAXONARA) for live duo performances, solo violinist, solo saxophonist, or DJ with sax/violin across Barcelona, Sitges, Girona, Tarragona, and Madrid.">
-    <link rel="canonical" href="https://www.tudominio.com/en/">
-    <link rel="alternate" hreflang="es" href="https://www.tudominio.com/" />
-    <link rel="alternate" hreflang="ca" href="https://www.tudominio.com/ca/" />
-    <link rel="alternate" hreflang="en" href="https://www.tudominio.com/en/" />
+    <link rel="canonical" href="https://www.violinsax.com/en/">
+    <link rel="alternate" hreflang="es" href="https://www.violinsax.com/" />
+    <link rel="alternate" hreflang="ca" href="https://www.violinsax.com/ca/" />
+    <link rel="alternate" hreflang="en" href="https://www.violinsax.com/en/" />
 </head>
 <body>
 

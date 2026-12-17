@@ -5,7 +5,7 @@
     <?php include "common-php/head.html"; ?>
     <title>DJ + Saxo y DJ + Violín en Directo para Fiestas y Bodas | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Show de DJ con saxofón o DJ con violín en directo para bodas, fiestas privadas, beach clubs y eventos corporativos en Barcelona, Sitges, Girona, Tarragona y Madrid.">
-    <link rel="canonical" href="https://www.tudominio.com/dj-saxo-violin.php">
+    <link rel="canonical" href="https://www.violinsax.com/dj-saxo-violin.php">
 </head>
 <body>
     <?php include "common-php/navbar-es.html"; ?>

@@ -8,12 +8,12 @@ $lang = 'es';
 
     <title>Violin &amp; Sax Fusion | Dúo de Violín y Saxo para Bodas y Eventos</title>
     <meta name="description" content="Contratación de dúo de violín y saxofón (Diana y Arnald SAXONARA), violinista solista, saxofonista o DJ con saxo/violín para bodas, terrazas y eventos en Barcelona, Sitges, Girona, Tarragona y Madrid.">
-    <link rel="canonical" href="https://www.tudominio.com/">
+    <link rel="canonical" href="https://www.violinsax.com/">
     
     <!-- Etiquetes multiidioma per a SEO -->
-    <link rel="alternate" hreflang="es" href="https://www.tudominio.com/" />
-    <link rel="alternate" hreflang="ca" href="https://www.tudominio.com/ca/" />
-    <link rel="alternate" hreflang="en" href="https://www.tudominio.com/en/" />
+    <link rel="alternate" hreflang="es" href="https://www.violinsax.com/" />
+    <link rel="alternate" hreflang="ca" href="https://www.violinsax.com/ca/" />
+    <link rel="alternate" hreflang="en" href="https://www.violinsax.com/en/" />
 </head>
 <body>
 

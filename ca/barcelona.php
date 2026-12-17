@@ -5,7 +5,7 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>Violinista i Saxofonista per a Bodes a Barcelona | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Duo de violí i saxòfon per a bodes, hotels de luxe i esdeveniments corporatius a Barcelona. La Diana i l'Arnald SAXONARA en directe.">
-    <link rel="canonical" href="https://www.tudominio.com/ca/barcelona.php">
+    <link rel="canonical" href="https://www.violinsax.com/ca/barcelona.php">
 </head>
 <body>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-ca.html"; ?>

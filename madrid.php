@@ -5,7 +5,7 @@
     <?php include "common-php/head.html"; ?>
     <title>Dúo Violín y Saxo para Eventos y Bodas en Madrid | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Contratación de dúo de violín y saxofón, violinista, saxofonista y show con DJ en Madrid para eventos corporativos, galas, terrazas y bodas exclusivas.">
-    <link rel="canonical" href="https://www.tudominio.com/madrid.php">
+    <link rel="canonical" href="https://www.violinsax.com/madrid.php">
 </head>
 <body>
     <?php include "common-php/navbar-es.html"; ?>

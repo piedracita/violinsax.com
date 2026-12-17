@@ -5,7 +5,7 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>Violin &amp; Sax Duo in Girona &amp; Costa Brava | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Live music for weddings, country estates, and corporate events in Girona and Costa Brava. Violin and saxophone duo, soloists, and DJ shows.">
-    <link rel="canonical" href="https://www.tudominio.com/en/girona.php">
+    <link rel="canonical" href="https://www.violinsax.com/en/girona.php">
 </head>
 <body>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-en.html"; ?>

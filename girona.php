@@ -5,7 +5,7 @@
     <?php include "common-php/head.html"; ?>
     <title>Dúo Violín y Saxo en Girona y Costa Brava | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Música en directo para bodas, masías y eventos corporativos en Girona y Costa Brava. Dúo de violín y saxofón, solistas y show con DJ.">
-    <link rel="canonical" href="https://www.tudominio.com/girona.php">
+    <link rel="canonical" href="https://www.violinsax.com/girona.php">
 </head>
 <body>
     <?php include "common-php/navbar-es.html"; ?>

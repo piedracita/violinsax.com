@@ -5,7 +5,7 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>Hire a Violinist for Weddings &amp; Romantic Events | Diana</title>
     <meta name="description" content="Professional violinist (Diana) for wedding ceremonies, romantic moments, intimate dinners, and events in Barcelona, Sitges, Girona, Tarragona, and Madrid.">
-    <link rel="canonical" href="https://www.tudominio.com/en/wedding-violin.php">
+    <link rel="canonical" href="https://www.violinsax.com/en/wedding-violin.php">
 </head>
 <body>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-en.html"; ?>

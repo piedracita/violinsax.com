@@ -5,7 +5,7 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>Saxophonist for Weddings, Jazz &amp; Events | Arnald SAXONARA</title>
     <meta name="description" content="Professional saxophonist (Arnald SAXONARA) for jazz events, cocktail hours, terraces, private parties, and corporate events in Barcelona, Sitges, Girona, Tarragona, and Madrid.">
-    <link rel="canonical" href="https://www.tudominio.com/en/saxophonist-events.php">
+    <link rel="canonical" href="https://www.violinsax.com/en/saxophonist-events.php">
 </head>
 <body>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-en.html"; ?>

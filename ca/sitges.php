@@ -5,7 +5,7 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>Música en Directe per a Bodes i Esdeveniments a Sitges | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Duo de violí i saxòfon, violinista, saxofonista i DJ amb saxo o violí per a bodes, viles, terrasses i beach clubs a Sitges. Diana i Arnald SAXONARA en viu.">
-    <link rel="canonical" href="https://www.tudominio.com/ca/sitges.php">
+    <link rel="canonical" href="https://www.violinsax.com/ca/sitges.php">
 </head>
 <body>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-ca.html"; ?>

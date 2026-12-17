@@ -5,7 +5,7 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>Duo Violí i Saxo per a Esdeveniments i Bodes a Madrid | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Contractació de duo de violí i saxòfon, violinista, saxofonista i xou amb DJ a Madrid per a esdeveniments corporatius, gales, terrasses i bodes.">
-    <link rel="canonical" href="https://www.tudominio.com/ca/madrid.php">
+    <link rel="canonical" href="https://www.violinsax.com/ca/madrid.php">
 </head>
 <body>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-ca.html"; ?>

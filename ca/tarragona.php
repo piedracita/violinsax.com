@@ -5,7 +5,7 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/head.html"; ?>
     <title>Violinista i Saxofonista per a Esdeveniments a Tarragona | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Duo de violí i saxòfon, violinista, saxofonista i DJ amb saxo o violí per a bodes, terrasses i esdeveniments corporatius a Tarragona i Costa Daurada.">
-    <link rel="canonical" href="https://www.tudominio.com/ca/tarragona.php">
+    <link rel="canonical" href="https://www.violinsax.com/ca/tarragona.php">
 </head>
 <body>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-ca.html"; ?>

@@ -5,7 +5,7 @@
     <?php include "common-php/head.html"; ?>
     <title>Música en Directo para Bodas y Eventos en Sitges | Violin &amp; Sax Fusion</title>
     <meta name="description" content="Dúo de violín y saxofón, violinista, saxofonista y DJ con saxo o violín para bodas, villas, terrazas y beach clubs en Sitges. Diana y Arnald SAXONARA en vivo.">
-    <link rel="canonical" href="https://www.tudominio.com/sitges.php">
+    <link rel="canonical" href="https://www.violinsax.com/sitges.php">
 </head>
 <body>
     <?php include "common-php/navbar-es.html"; ?>
