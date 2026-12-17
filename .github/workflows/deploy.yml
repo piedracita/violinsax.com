@@ -31,7 +31,11 @@ jobs:
           port: 21
           timeout: 60000
           exclude: |
+            **/.git*/**
+            .git/**
             .git*
+            **/.github/**
             .github/**
             README.md
+
 
