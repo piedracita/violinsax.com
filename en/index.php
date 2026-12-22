@@ -12,7 +12,9 @@
 </head>
 <body>
 
-    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-en.html"; ?>
+    <!-- NAVBAR-->
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar/en.html"; ?>
+    <!-- /NAVBAR-->
 
     <!-- HERO -->
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/hero/main-en.html"; ?>

@@ -8,7 +8,9 @@
     <link rel="canonical" href="https://www.violinsax.com/saxofonista-eventos.php">
 </head>
 <body>
-    <?php include "common-php/navbar-es.html"; ?>
+    <!-- NAVBAR-->
+    <?php include "common-php/navbar/es.html"; ?>
+    <!-- /NAVBAR-->
 
     <section class="section bg-dark-alt" id="jazz">
         <div class="container">

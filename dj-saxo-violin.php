@@ -8,7 +8,9 @@
     <link rel="canonical" href="https://www.violinsax.com/dj-saxo-violin.php">
 </head>
 <body>
-    <?php include "common-php/navbar-es.html"; ?>
+    <!-- NAVBAR-->
+    <?php include "common-php/navbar/es.html"; ?>
+    <!-- /NAVBAR-->
 
     <section class="section bg-dark-alt">
         <div class="container">

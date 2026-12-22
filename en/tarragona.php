@@ -8,7 +8,9 @@
     <link rel="canonical" href="https://www.violinsax.com/en/tarragona.php">
 </head>
 <body>
-    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-en.html"; ?>
+    <!-- NAVBAR-->
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar/en.html"; ?>
+    <!-- /NAVBAR-->
 
     <section class="section bg-dark-alt">
         <div class="container">

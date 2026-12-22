@@ -12,7 +12,9 @@
 </head>
 <body>
 
-    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-ca.html"; ?>
+    <!-- NAVBAR-->
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar/ca.html"; ?>
+    <!-- /NAVBAR-->
 
     <section class="hero">
         <div class="hero-overlay"></div>

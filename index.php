@@ -17,7 +17,9 @@ $lang = 'es';
 </head>
 <body>
 
-    <?php include "common-php/navbar-es.html"; ?>
+    <!-- NAVBAR-->
+    <?php include "common-php/navbar/es.html"; ?>
+    <!-- /NAVBAR-->
 
 
     <!-- HERO -->
