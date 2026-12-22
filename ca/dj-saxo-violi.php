@@ -20,7 +20,10 @@
         </div>
     </section>
 
+    <!-- FOOTER -->
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/footer/ca.html"; ?>
+    <!-- /FOOTER -->
+     
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/whatsapp-float.php"; ?>
 </body>
 </html>

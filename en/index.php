@@ -116,7 +116,10 @@
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/contact-form/en.html"; ?>
     <!-- /CONTACT FORM -->
 
+    <!-- FOOTER -->
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/footer/en.html"; ?>
+    <!-- /FOOTER -->
+    
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/whatsapp-float.php"; ?>
 
 </body>

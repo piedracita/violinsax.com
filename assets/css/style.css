@@ -179,7 +179,7 @@ a {
     min-height: 85vh;
     display: flex;
     align-items: center;
-    background: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+    background: url('/assets/img/hero/violin-christmas-event-barcelona-triangle.webp') center/cover no-repeat;
 }
 
 .hero-overlay {

@@ -124,7 +124,10 @@ $lang = 'es';
     <?php include "common-php/contact-form/es.html"; ?>
     <!-- /CONTACT FORM -->
 
+    <!-- FOOTER -->
     <?php include "common-php/footer/es.html"; ?>
+    <!-- /FOOTER -->
+
     <?php include "common-php/whatsapp-float.php"; ?>
 
 </body>
