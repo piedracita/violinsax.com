@@ -49,7 +49,7 @@
         </div>
     </section>
 
-    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/footer-en.html"; ?>
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/footer/en.html"; ?>
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/whatsapp-float.php"; ?>
 </body>
 </html>

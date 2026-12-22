@@ -1,0 +1,55 @@
+<section id="contacto" class="section">
+    <div class="container contact-wrapper">
+        <div class="section-header">
+            <span class="pre-title">Contacto</span>
+            <h2>Reserva tu <span>Fecha</span></h2>
+            <p>Cuéntanos los detalles de tu evento y te enviaremos un presupuesto personalizado sin compromiso.</p>
+        </div>
+
+        <form action="enviar.php" method="POST" class="contact-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="nombre">Nombre *</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="fecha">Fecha del evento *</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                <div class="form-group">
+                    <label for="ciudad">Ciudad / Lugar *</label>
+                    <input type="text" id="ciudad" name="ciudad" required placeholder="Ej: Barcelona, Sitges, Girona...">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="formacion">Formación de interés</label>
+                <select id="formacion" name="formacion">
+                    <option value="Duo Violin & Sax">Dúo Violín &amp; Saxo</option>
+                    <option value="Solo Violin">Violinista solista (Diana)</option>
+                    <option value="Solo Saxo">Saxofonista solista (Arnald SAXONARA)</option>
+                    <option value="DJ + Saxo">DJ + Saxo</option>
+                    <option value="DJ + Violin">DJ + Violín</option>
+                    <option value="Asesoramiento">Aún no lo sé, recomendadme</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Cuéntanos más detalles</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Tipo de evento, horario aproximado, estilo musical..."></textarea>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">Enviar Solicitud</button>
+                <p class="alt-contact">O escríbenos directamente a <a href="<?php echo $mailto_url; ?>">info@violinsax.com</a></p>
+            </div>
+        </form>
+    </div>
+</section>
