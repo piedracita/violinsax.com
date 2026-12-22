@@ -14,18 +14,9 @@
 
     <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/navbar-en.html"; ?>
 
-    <section class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <span class="pre-title">Diana (Violin) &amp; Arnald SAXONARA (Sax)</span>
-            <h1>Violin &amp; Sax <span>Fusion</span></h1>
-            <p class="hero-subtitle">Sophisticated, high-energy live music for weddings, terraces, private parties, and corporate events in Barcelona, Sitges, Girona, Tarragona, and Madrid.</p>
-            <div class="hero-buttons">
-                <a href="#contacto" class="btn-primary">Check Availability</a>
-                <a href="#videos" class="btn-outline">Watch Videos</a>
-            </div>
-        </div>
-    </section>
+    <!-- HERO -->
+    <?php include $_SERVER['DOCUMENT_ROOT'] . "/common-php/hero/main-en.html"; ?>
+    <!-- /HERO -->
 
     <section id="formaciones" class="section bg-dark-alt">
         <div class="container">

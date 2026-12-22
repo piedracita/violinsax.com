@@ -19,19 +19,10 @@ $lang = 'es';
 
     <?php include "common-php/navbar-es.html"; ?>
 
+
     <!-- HERO -->
-    <section class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <span class="pre-title">Diana (Violín) &amp; Arnald SAXONARA (Saxo)</span>
-            <h1>Violin &amp; Sax <span>Fusion</span></h1>
-            <p class="hero-subtitle">Música en directo elegante y vibrante para bodas, terrazas, fiestas privadas y eventos corporativos en Barcelona, Sitges, Girona, Tarragona y Madrid.</p>
-            <div class="hero-buttons">
-                <a href="#contacto" class="btn-primary">Consultar Disponibilidad</a>
-                <a href="#videos" class="btn-outline">Ver Vídeos</a>
-            </div>
-        </div>
-    </section>
+    <?php include "common-php/hero/main-es.html"; ?>
+    <!-- /HERO -->
 
     <!-- FORMACIONES (Dúo, Individual i DJ) -->
     <section id="formaciones" class="section bg-dark-alt">
@@ -120,7 +111,6 @@ $lang = 'es';
     <!-- VIDEOS MAIN -->
     <?php include "common-php/videos/main-es.html"; ?>
     <!-- /VIDEOS MAIN -->
-
 
     <!-- GALERIA MAIN -->
     <?php include "common-php/galleries/main-es.html"; ?>
